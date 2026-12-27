@@ -1,0 +1,1290 @@
+{
+  "utc": "2026-12-26T00:18:31.424091+00:00",
+  "exact_source_terminal_sha": "c95aa0cfef9b04924abefba67be3c503058592b67cf61824d702d7f5eea78674",
+  "raw_and_mask_exact": true,
+  "strict_compiled_wrapper_sha": "4f9d45aa07a1c53af15c365d0001a1eb0384fe25f36ef4d4f410bab402e16ecd",
+  "strict_compiled_completion_sha": "adfde788f4d49d7f4c39de249ff34f5803b979e181a5fe0e597b67944a5d94b6",
+  "actual_result": {
+    "samples": 2827825,
+    "batches": [
+      {
+        "flat_start": 0,
+        "flat_stop": 43505,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "1d4f11a24d99a76ebeab2bd868053b406ea5b4d6707b0319beaf02965333bc66"
+      },
+      {
+        "flat_start": 43505,
+        "flat_stop": 87010,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "71db53129117f8f2bd9facb87364b3bc99b9eac9f312c1261212660ce06de0e1"
+      },
+      {
+        "flat_start": 87010,
+        "flat_stop": 130515,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "906bd089b621bc2b914b96ac11ac0bbd6b8390612755323f7d9b0b2dbfda89b1"
+      },
+      {
+        "flat_start": 130515,
+        "flat_stop": 174020,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "b1613372d589c527b31b619db1b11a43f449d23ec814d52152afe9852f0a1234"
+      },
+      {
+        "flat_start": 174020,
+        "flat_stop": 217525,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "af8e7cb946c1d9a64357471a491c8e5a0cb2e0dbee2f8a8d66dcc5ec09a54617"
+      },
+      {
+        "flat_start": 217525,
+        "flat_stop": 261030,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "a680af8185d89c97fbee7000e15f482033586f080c25f359faf150ceb563c7a4"
+      },
+      {
+        "flat_start": 261030,
+        "flat_stop": 304535,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "a4b7025da46dcf9fe2eea6640fd014614fcdec4be96d83fa234d850289942b15"
+      },
+      {
+        "flat_start": 304535,
+        "flat_stop": 348040,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "97eee28caa07b9e33ed49e356566189b766781352cb0a11b6562ea8375957c04"
+      },
+      {
+        "flat_start": 348040,
+        "flat_stop": 391545,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "6db636da04f53e79ca61fd0105b67bfd8715b747699a9cdcec3fad3010ca0f93"
+      },
+      {
+        "flat_start": 391545,
+        "flat_stop": 435050,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "b7819ed7ae55ae9031919bac0a5bffbf3664b9663401f81fe88de1708a19db05"
+      },
+      {
+        "flat_start": 435050,
+        "flat_stop": 478555,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d75d2bbd1a7356349ac99cf51fbbb239b7e151531eb40c7a735bd674a828c8d7"
+      },
+      {
+        "flat_start": 478555,
+        "flat_stop": 522060,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "778357ae5e7763ece21275300c4e8cfcf44c7346c32b0a8584e478e0ea529e06"
+      },
+      {
+        "flat_start": 522060,
+        "flat_stop": 565565,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "de574dd05a5be315e3c540719e7058e3c24fc91241a2bd32c601c11539b8dfc7"
+      },
+      {
+        "flat_start": 565565,
+        "flat_stop": 609070,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "4753ca13983c2442027c96270e0ae6119b206328237cd3904939759e531268e2"
+      },
+      {
+        "flat_start": 609070,
+        "flat_stop": 652575,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d343a0bde406ca07bd381692655eb09acb5c8e01e4b0c2a24d720c865401f92e"
+      },
+      {
+        "flat_start": 652575,
+        "flat_stop": 696080,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "f36dc34b4b24bb44cf457cc84e1fa8228dc91a40799d06aec763c1543ee9572e"
+      },
+      {
+        "flat_start": 696080,
+        "flat_stop": 739585,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "42bdbefe7571f4771b2791af9110bfdab663f9a20e2af6abcf1d18a9f36e590d"
+      },
+      {
+        "flat_start": 739585,
+        "flat_stop": 783090,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "1234f01d960c398f6ec765a50a4047dcb65680fb802504f3a72bc558930911de"
+      },
+      {
+        "flat_start": 783090,
+        "flat_stop": 826595,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "dfbfff7b668c94711dcea8d5c64959290799df5b69dd3c5687e1444a035213b4"
+      },
+      {
+        "flat_start": 826595,
+        "flat_stop": 870100,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d11a2db2cc75cc7c3f6abd54c1cc7802fd3ec6b6062413a878cafb9893aea81e"
+      },
+      {
+        "flat_start": 870100,
+        "flat_stop": 913605,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "a86fa0e87ae866fca1dcec58b9870b54fd45212f5224fb68e0cfa5d17125bf48"
+      },
+      {
+        "flat_start": 913605,
+        "flat_stop": 957110,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "96e1461374ac9ebf2637a394f8616f05db1a4a0a5dadfb34e9f7e5ba52555dde"
+      },
+      {
+        "flat_start": 957110,
+        "flat_stop": 1000615,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "f1cbee4a91cca7ac3f04b1212e1dcebef2eb9639328d5f4467b576f043b81900"
+      },
+      {
+        "flat_start": 1000615,
+        "flat_stop": 1044120,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "82e262aa3c2e6fd633c71ae55c983e78f2313b5c99087b520ccdf017a1e0da71"
+      },
+      {
+        "flat_start": 1044120,
+        "flat_stop": 1087625,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "59e6a0f231679c088d45da74978182370103a0b5ee49b5d887c9f10b75ece2af"
+      },
+      {
+        "flat_start": 1087625,
+        "flat_stop": 1131130,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "8098dbdb4a2c2f0692ad8398304e8b4b2cdb746eb38a9298a01ee1de14744cbd"
+      },
+      {
+        "flat_start": 1131130,
+        "flat_stop": 1174635,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "78f535e657f390fac6f3919f8dc49844b90e5ddf6b5db848a3109fabb8d9d941"
+      },
+      {
+        "flat_start": 1174635,
+        "flat_stop": 1218140,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "23463e1e9bc557e6e1c2d020da7d18653201f1719a229523bd94b1f67c359e85"
+      },
+      {
+        "flat_start": 1218140,
+        "flat_stop": 1261645,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "3122f6be38ba8946f4a7c4fcc73877b4bd7292a3ddbdd30ef4b6538c0b5e3801"
+      },
+      {
+        "flat_start": 1261645,
+        "flat_stop": 1305150,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "7dbd352b0826c062086d091361a954a5e560406a0171fef0993a72ed7bc947a7"
+      },
+      {
+        "flat_start": 1305150,
+        "flat_stop": 1348655,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "65cc59f1cd078632f2ac3ed2a25cd85d5d68d559ca32bbc12efc658cbd9c30be"
+      },
+      {
+        "flat_start": 1348655,
+        "flat_stop": 1392160,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "8daf5f9ecac24e8ca53937291f456f5bd2851cec860638ab1445507f730402bb"
+      },
+      {
+        "flat_start": 1392160,
+        "flat_stop": 1435665,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "e8accd29690103048d64509369bc1f4f455b793e7c7a248364e75e8a2a83286f"
+      },
+      {
+        "flat_start": 1435665,
+        "flat_stop": 1479170,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d515c65d41ae7ade284ef1cd86ebf116385aa166cc7147a3c1bda37836cb68a6"
+      },
+      {
+        "flat_start": 1479170,
+        "flat_stop": 1522675,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "44e5bf2586c5983474875cf46b6d994647b1c11ff8caa9b33f9f20c666b281cc"
+      },
+      {
+        "flat_start": 1522675,
+        "flat_stop": 1566180,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "96a74c0c24ae1ffc0059e26237b0b5e89e73b6939a2681fbe7a8fe2e80750d3f"
+      },
+      {
+        "flat_start": 1566180,
+        "flat_stop": 1609685,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "4a4bc9685c6a5b3ce6eaae5ed0ad6957ca4745d29ca075a0f9d540d9c2cab78f"
+      },
+      {
+        "flat_start": 1609685,
+        "flat_stop": 1653190,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "2ce7db99e253024f2d69e240060489fd77f5c67955f15dd1080fe46fec0ed0f3"
+      },
+      {
+        "flat_start": 1653190,
+        "flat_stop": 1696695,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "de786b4ce35bebe43ab2fc5e7d8c84e8568fcd8ed39a59afc5a2506a123ca412"
+      },
+      {
+        "flat_start": 1696695,
+        "flat_stop": 1740200,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "8e2c556c530c45cb9e292963da81e26e160f07f40e406b6807377c66d698f5c3"
+      },
+      {
+        "flat_start": 1740200,
+        "flat_stop": 1783705,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "79b8345558b56a3f27c058f695e9953c75b13dab2cda8fb1d3ec55e56911d077"
+      },
+      {
+        "flat_start": 1783705,
+        "flat_stop": 1827210,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "e6e9d021ce841b97c55beefb4109ddad0dc1e86509355df4c74a231cc50f61e5"
+      },
+      {
+        "flat_start": 1827210,
+        "flat_stop": 1870715,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "85ad51358b0f5af2dfdf8dea9b537ce09eca895900161858220e21a22e7c779c"
+      },
+      {
+        "flat_start": 1870715,
+        "flat_stop": 1914220,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "499316fdfddb16f25593b78ed30288c82aa102c0c67d665ce031d5e2b5631018"
+      },
+      {
+        "flat_start": 1914220,
+        "flat_stop": 1957725,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "975b4b1886c47f1272dcd6120190cd7920ddb36469c9145a7504b79214e38a94"
+      },
+      {
+        "flat_start": 1957725,
+        "flat_stop": 2001230,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "2bf4a1875bf12b49d3d5fbc30b1e94469545fc752098340e72d24d99d5439837"
+      },
+      {
+        "flat_start": 2001230,
+        "flat_stop": 2044735,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "951b0b39f9f200e6edf737a8e41a71d38f7b35dc3998e89ca83b225d9b13f55a"
+      },
+      {
+        "flat_start": 2044735,
+        "flat_stop": 2088240,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d3183f316c41243bb6934e5e9803363b57a5777a970dce17035087a548f64e48"
+      },
+      {
+        "flat_start": 2088240,
+        "flat_stop": 2131745,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "5adb440bb6a4d8031459c4b6c1c48d5e26dfdb0ceb9eb8d32ca01e63a221ed06"
+      },
+      {
+        "flat_start": 2131745,
+        "flat_stop": 2175250,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "1788ba0d10d5657f0f643def342a2ff10eb68deff9fdeca2d7da4885a9225a49"
+      },
+      {
+        "flat_start": 2175250,
+        "flat_stop": 2218755,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "9ded124ba5a9f4c773d00ca3e70849e78086a5d82fd31c5ba85dab9ed0a3cca6"
+      },
+      {
+        "flat_start": 2218755,
+        "flat_stop": 2262260,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "f1505435ca6e0ba8e5b2da2f2958c0f3ed9dcd03a63b96e553703fe063102f92"
+      },
+      {
+        "flat_start": 2262260,
+        "flat_stop": 2305765,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "b2e36845cdeef721ecf2bf888fad898ec76ee1c5df5cd5b39a69b8b7ef3043df"
+      },
+      {
+        "flat_start": 2305765,
+        "flat_stop": 2349270,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "e1e0a546c944cee668f336410838356a92abd324c41f01b49e7552e64957e1ac"
+      },
+      {
+        "flat_start": 2349270,
+        "flat_stop": 2392775,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "a88ef688f1488317b160fa91362a8ddb1e46273151ac5a1c0f6a861fc3323494"
+      },
+      {
+        "flat_start": 2392775,
+        "flat_stop": 2436280,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "e76838246d0bb6ffdd794caa632b41b9f436250fcdd5c9eacded66a69ab0f61f"
+      },
+      {
+        "flat_start": 2436280,
+        "flat_stop": 2479785,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "6917cdcbcdcaf0eb636f85fc9a2ab943eb640b035d5f21155aa75ef5b70e452e"
+      },
+      {
+        "flat_start": 2479785,
+        "flat_stop": 2523290,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "b906bca49b6f2c96e7d29b67ed3bd017d7c595c75df1c798e97147ef7292f59f"
+      },
+      {
+        "flat_start": 2523290,
+        "flat_stop": 2566795,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "d2f8207e8c4e08f09cdaa9172ced9a508155e059e7e0477134e32f0bc8e80cd8"
+      },
+      {
+        "flat_start": 2566795,
+        "flat_stop": 2610300,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "8fdfe55dc44df99ccd57988058851b51045732893b851dc14b1aa975bf659189"
+      },
+      {
+        "flat_start": 2610300,
+        "flat_stop": 2653805,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "e9921b2dda151edcb14c13c2bb29c39330260e7589d77a30b3e168dbe28e8bb9"
+      },
+      {
+        "flat_start": 2653805,
+        "flat_stop": 2697310,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "621bf74cf4098dba68d95d8f70134fe603c92a6634bc45ee2570ae25afc3afac"
+      },
+      {
+        "flat_start": 2697310,
+        "flat_stop": 2740815,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "6aecb9a899e262b3175968dc6aa46ade853b85bacdbbe5f050b69303483f858e"
+      },
+      {
+        "flat_start": 2740815,
+        "flat_stop": 2784320,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "95316a82e2d0b405cb34e02b8394a6ec14d974e65eefed7cc3b154bda14ce102"
+      },
+      {
+        "flat_start": 2784320,
+        "flat_stop": 2827825,
+        "stored_coordinate_shape": [
+          113,
+          385,
+          3
+        ],
+        "raw_shape": [
+          113,
+          385
+        ],
+        "coordinate_f64_sha256": "13ae561aa679f3954be327dc391953fe716ec20fbd792e878f8eab6fbf3bb89b"
+      }
+    ],
+    "raw_f32_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+    "all8_positive_bool_sha256": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+    "raw_npy_sha256": "ff5ba9d3225ac6a6fecd3898916ee557c485990c408fa46705e9ae5741e0aef9",
+    "mask_npy_sha256": "cd3018267dc5b26c20fa55d28c921b05a52a6b609d6eaedf6ef71ba9fddf5df6",
+    "all8_exact_plane_union_and_batch_hashes_verified": true,
+    "output_is_fixed_coordinates_only": true,
+    "upstream_float64_then_float32": true,
+    "schema": "strict-guarded-compiled-plane-complete-v1",
+    "plan_sha256": "d30722173255dbc7f145e31b22c2e8e9fa497011c1111925db642edc58e9cdb0",
+    "source_inventory_sha256": "8fd9dad16d720d6a42c002b64e0784c08131098c9bd080e70c28fed710821c9e",
+    "source_kind": "verified_actual_full_original_cache",
+    "actual_original_receipts_consistency_rows": [
+      {
+        "key": [
+          19,
+          3,
+          6
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/3/6",
+        "etag": "\"c24f222fae15ea4ef0b52412b5ad2635\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "41e06a0f4ed9ed31cc9b2bd343c2886dc24471ac906995121496975c94d03794",
+        "actual_receipt_sha256": "aebc5d1f5b692ee3323da0d70dba57910a9ceb7ace7daa2d40f23789e7b909ae",
+        "ordinal": 0
+      },
+      {
+        "key": [
+          19,
+          3,
+          7
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/3/7",
+        "etag": "\"237c4fdf04a815640fefb1ce59435bbc\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "f5e294d4962755fc81dccd51a0a5a4de26a8b824f4f0492d0e6df8df28615312",
+        "actual_receipt_sha256": "fdbbb9ec1099dd4a272f6bb7d3303296f32a6952c27aacbb4147d769643bcab8",
+        "ordinal": 1
+      },
+      {
+        "key": [
+          19,
+          3,
+          8
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/3/8",
+        "etag": "\"c12c12c183c032969e8daba9814ee904\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "3b7efb63dd4be42d4749702354a2507c444e3bfde379a5447f958d69425d94b6",
+        "actual_receipt_sha256": "b78f54f9679077e5caa18b0b50854fdf0b9dd26a55354566a4463596e70c0dbb",
+        "ordinal": 2
+      },
+      {
+        "key": [
+          19,
+          4,
+          6
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/4/6",
+        "etag": "\"c3a65510f2093eab22ddaf88436293cf\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "3056b2847ccc846e7837c3f95fc5ea589543dacc05ebc1c9076da4ed7133bfc1",
+        "actual_receipt_sha256": "360199305de0755f17062403d7ee829a31caa22941f66f6aa9a41837e2db2291",
+        "ordinal": 3
+      },
+      {
+        "key": [
+          19,
+          4,
+          7
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/4/7",
+        "etag": "\"b1153ce5bfc61b7f022bece71931c198\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "6d281c43a96ca4a84ea9213ccad594ac8ad00a44130cc17e4af5f1485ab10d03",
+        "actual_receipt_sha256": "355c3beefb7e86b6c00cfe4b3e595ea475a4f311c24e76b7b87fca24559c770c",
+        "ordinal": 4
+      },
+      {
+        "key": [
+          19,
+          4,
+          8
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/4/8",
+        "etag": "\"dc45ca0bbaeed10275697d3887b3ceb7\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "5ee85f330fecc01d395e0c5b2bf2b991da458a243127200036194d01926cf61b",
+        "actual_receipt_sha256": "fa9552c3a1ccea4178fa783488f033aee866e1e998e22876cf62f984dbbf4992",
+        "ordinal": 5
+      },
+      {
+        "key": [
+          19,
+          4,
+          9
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/4/9",
+        "etag": "\"e54a71d6165a4ed1960dd6a3e755ed53\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "e7a803e187cf33e74e514e3b1a51071d78872e21e703616ddf2e7113873ec0cb",
+        "actual_receipt_sha256": "4dbd5d163c011714e5b237cdbdd328865edb979f5dbd142d09f52e1e445cdb69",
+        "ordinal": 6
+      },
+      {
+        "key": [
+          19,
+          5,
+          7
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/5/7",
+        "etag": "\"8743706c8fa7a675602da5db5dc6ca73\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "7bf065c1c9b0c562202ebf8844dd685c0b897c34ad3c0529e8b353de8c63a3fe",
+        "actual_receipt_sha256": "d2019185c73f91923ab109c41e29e53c0f5d88e7681a179a9063befef2fb6d28",
+        "ordinal": 7
+      },
+      {
+        "key": [
+          19,
+          5,
+          8
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/5/8",
+        "etag": "\"dc7e3d5465adec70e6bf8871ae969289\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "ae36dccf0838abe7d5a1fdcac698ef85fb1c006e2766506527b6a2cbdaf9c47e",
+        "actual_receipt_sha256": "b0ba169c00ba9b1a193212ca53ade74ff96dbc77a0430bb294d81c61d5c408bf",
+        "ordinal": 8
+      },
+      {
+        "key": [
+          19,
+          5,
+          9
+        ],
+        "range_inclusive": [
+          0,
+          2097151
+        ],
+        "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0191/volumes/20250821151635-9.362um-1.2m-113keV-masked.zarr/2/19/5/9",
+        "etag": "\"3b5af41974807db60da21c92f2066a73\"",
+        "http": 206,
+        "actual_body_bytes": 2097152,
+        "actual_body_sha256": "00196c6cf501ce5bc1b8697f0c1edf4846055f1e0326ad26174d364e3a2a835d",
+        "actual_receipt_sha256": "910e24ad53c6e576f3644d96a1a0aa17242e309a91e377a4860091b9ea1477ba",
+        "ordinal": 9
+      }
+    ],
+    "locally_derived_parts_not_network_receipts": [
+      {
+        "key": [
+          19,
+          3,
+          6
+        ],
+        "range_inclusive": [
+          114688,
+          327679
+        ],
+        "locally_derived_sha256": "be95e55d0b9cce13264ad29c0464d03d1c8c6961732c8bb1fb5d48086df8ac7f",
+        "bytes": 212992,
+        "retained_complete_original_sha256": "41e06a0f4ed9ed31cc9b2bd343c2886dc24471ac906995121496975c94d03794",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          3,
+          7
+        ],
+        "range_inclusive": [
+          114688,
+          327679
+        ],
+        "locally_derived_sha256": "b2bb6db6d5315a498550890b6f9f8b0b165923ba3592ce11c73449e141193db9",
+        "bytes": 212992,
+        "retained_complete_original_sha256": "f5e294d4962755fc81dccd51a0a5a4de26a8b824f4f0492d0e6df8df28615312",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          3,
+          8
+        ],
+        "range_inclusive": [
+          114688,
+          196607
+        ],
+        "locally_derived_sha256": "a92d9ceab42680ba35c970eb31984b7bb13111fafc5d5404939e9fe1a5cddd65",
+        "bytes": 81920,
+        "retained_complete_original_sha256": "3b7efb63dd4be42d4749702354a2507c444e3bfde379a5447f958d69425d94b6",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          4,
+          6
+        ],
+        "range_inclusive": [
+          114688,
+          1982463
+        ],
+        "locally_derived_sha256": "f4eb90047be9327dbd41431969641035210cb81816aa74693c26054ae68d5ccf",
+        "bytes": 1867776,
+        "retained_complete_original_sha256": "3056b2847ccc846e7837c3f95fc5ea589543dacc05ebc1c9076da4ed7133bfc1",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          4,
+          7
+        ],
+        "range_inclusive": [
+          114688,
+          1982463
+        ],
+        "locally_derived_sha256": "f6ca081e83d66db12df891131c1408cde6de082f15763524757c4e1e63483bb4",
+        "bytes": 1867776,
+        "retained_complete_original_sha256": "6d281c43a96ca4a84ea9213ccad594ac8ad00a44130cc17e4af5f1485ab10d03",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          4,
+          8
+        ],
+        "range_inclusive": [
+          114688,
+          1982463
+        ],
+        "locally_derived_sha256": "ad8fa92eeff24645cf5cf44965ece48b4f31236ea9341450d6cb9d5cd733b791",
+        "bytes": 1867776,
+        "retained_complete_original_sha256": "5ee85f330fecc01d395e0c5b2bf2b991da458a243127200036194d01926cf61b",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          4,
+          9
+        ],
+        "range_inclusive": [
+          114688,
+          475135
+        ],
+        "locally_derived_sha256": "323c2b6767ddf46b7da87f3b1664c6d0a6a5bcc86a98e00ddf4b167ed9014424",
+        "bytes": 360448,
+        "retained_complete_original_sha256": "e7a803e187cf33e74e514e3b1a51071d78872e21e703616ddf2e7113873ec0cb",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          4,
+          9
+        ],
+        "range_inclusive": [
+          1556480,
+          1982463
+        ],
+        "locally_derived_sha256": "f1f32d79480aac94ab8da8a16b39dc71412c6ce5b8eb6e6677b4172a25a2d7db",
+        "bytes": 425984,
+        "retained_complete_original_sha256": "e7a803e187cf33e74e514e3b1a51071d78872e21e703616ddf2e7113873ec0cb",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          5,
+          7
+        ],
+        "range_inclusive": [
+          458752,
+          1654783
+        ],
+        "locally_derived_sha256": "d2dfc89b0b2dd811befd519a554e7dbe86364c8bac1defe68b5fafd694ba072f",
+        "bytes": 1196032,
+        "retained_complete_original_sha256": "7bf065c1c9b0c562202ebf8844dd685c0b897c34ad3c0529e8b353de8c63a3fe",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          5,
+          8
+        ],
+        "range_inclusive": [
+          163840,
+          1982463
+        ],
+        "locally_derived_sha256": "d1ef1486ac763bc8b9061490e4ffff60d28cdd267a0a13df66143ecd1874d4d5",
+        "bytes": 1818624,
+        "retained_complete_original_sha256": "ae36dccf0838abe7d5a1fdcac698ef85fb1c006e2766506527b6a2cbdaf9c47e",
+        "not_network_receipt": true
+      },
+      {
+        "key": [
+          19,
+          5,
+          9
+        ],
+        "range_inclusive": [
+          311296,
+          1982463
+        ],
+        "locally_derived_sha256": "0b93fd59019d315cca12b2bbcd57f1125b3562354ceaa38e051cc1670a9fe306",
+        "bytes": 1671168,
+        "retained_complete_original_sha256": "00196c6cf501ce5bc1b8697f0c1edf4846055f1e0326ad26174d364e3a2a835d",
+        "not_network_receipt": true
+      }
+    ],
+    "exact_planned_plane_bytes": 11583488,
+    "logical_full_same_keys_bytes": 20971520,
+    "actual_source_carrier_bytes_verified": 20971520,
+    "immutable_generic_core_sha256": "f23dc13f4c15b869e06b396e8e0326f0a73df1822dbe78bba383702c1e7e655f",
+    "source_authority_and_coframe_authenticity_external": true,
+    "no_new_ink_or_geometry_claim": true
+  },
+  "source_not_fresh_HTTP": true,
+  "no_new_ink_or_geometry": true
+}

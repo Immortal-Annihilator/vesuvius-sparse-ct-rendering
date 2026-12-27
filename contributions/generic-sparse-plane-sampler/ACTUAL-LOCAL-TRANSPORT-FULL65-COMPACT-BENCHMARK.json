@@ -1,0 +1,105 @@
+{
+  "utc": "2026-12-25T23:31:06.041819+00:00",
+  "source_terminal_sha": "c95aa0cfef9b04924abefba67be3c503058592b67cf61824d702d7f5eea78674",
+  "prior_bit_exact_proof_sha": "ac83dee5eb751bdc1b0c9be2c1c0254b8ed772656e9445e18c277c154b7bbdf8",
+  "script_sha": "d9d761899e8a708f0058ebd4598da6e316d54460092445f0cfaa5bde8f0a2bcd",
+  "actual_local_transport_and_optional_compact_mem_copy_measured_not_network_or_cold_disk": true,
+  "actual_results": [
+    {
+      "rep": 0,
+      "method": "full",
+      "local_payload_bytes_read": 20971520,
+      "file_reads": 10,
+      "local_copy_and_sha_seconds": 0.09565919500164455,
+      "verified_source_init_seconds": 0.018797336997522507,
+      "exact_full65_render_seconds": 2.6325405950046843,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    },
+    {
+      "rep": 0,
+      "method": "sparse",
+      "local_payload_bytes_read": 11583488,
+      "file_reads": 11,
+      "local_copy_and_sha_seconds": 0.012374325000564568,
+      "verified_source_init_seconds": 0.013522011002351064,
+      "exact_full65_render_seconds": 1.7904378150051343,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    },
+    {
+      "rep": 1,
+      "method": "sparse",
+      "local_payload_bytes_read": 11583488,
+      "file_reads": 11,
+      "local_copy_and_sha_seconds": 0.014097147002757993,
+      "verified_source_init_seconds": 0.012979275998077355,
+      "exact_full65_render_seconds": 1.9718820409980253,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    },
+    {
+      "rep": 1,
+      "method": "full",
+      "local_payload_bytes_read": 20971520,
+      "file_reads": 10,
+      "local_copy_and_sha_seconds": 0.08019467999838525,
+      "verified_source_init_seconds": 0.0186493849978433,
+      "exact_full65_render_seconds": 2.239779063995229,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    },
+    {
+      "rep": 2,
+      "method": "full",
+      "local_payload_bytes_read": 20971520,
+      "file_reads": 10,
+      "local_copy_and_sha_seconds": 0.04794601800676901,
+      "verified_source_init_seconds": 0.017353374998492654,
+      "exact_full65_render_seconds": 2.1903033170019626,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    },
+    {
+      "rep": 2,
+      "method": "sparse",
+      "local_payload_bytes_read": 11583488,
+      "file_reads": 11,
+      "local_copy_and_sha_seconds": 0.01374837299954379,
+      "verified_source_init_seconds": 0.012899734996608458,
+      "exact_full65_render_seconds": 1.6050661400004174,
+      "float32_values": 2827825,
+      "raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+      "all8_positive_mask_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+      "all8_positive_count": 2827825
+    }
+  ],
+  "medians": {
+    "full": {
+      "local_payload_bytes_read": 20971520,
+      "file_reads": 10,
+      "local_copy_and_sha_seconds": 0.08019467999838525,
+      "verified_source_init_seconds": 0.0186493849978433,
+      "exact_full65_render_seconds": 2.239779063995229
+    },
+    "sparse": {
+      "local_payload_bytes_read": 11583488,
+      "file_reads": 11,
+      "local_copy_and_sha_seconds": 0.01374837299954379,
+      "verified_source_init_seconds": 0.012979275998077355,
+      "exact_full65_render_seconds": 1.7904378150051343
+    }
+  },
+  "same_render_and_actual_mask_all6": true,
+  "scientific_scope": "real PHerc0191 original CT 65 depth whole 12.948\u00d74.194mm camera, prior material continuity OFF; no new reading or source"
+}

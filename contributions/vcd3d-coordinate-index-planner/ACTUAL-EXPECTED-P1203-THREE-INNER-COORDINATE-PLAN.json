@@ -1,0 +1,62 @@
+{
+  "stored_points": 6591,
+  "actual_all8_corner_visits": 52728,
+  "global_inner_count": 3,
+  "outer_shard_count": 2,
+  "shards": [
+    {
+      "outer_zyx": [
+        0,
+        0,
+        0
+      ],
+      "inner": [
+        {
+          "global_inner_zyx": [
+            7,
+            4,
+            7
+          ],
+          "index_zyx": [
+            7,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "outer_zyx": [
+        0,
+        0,
+        1
+      ],
+      "inner": [
+        {
+          "global_inner_zyx": [
+            7,
+            3,
+            9
+          ],
+          "index_zyx": [
+            7,
+            3,
+            1
+          ]
+        },
+        {
+          "global_inner_zyx": [
+            7,
+            4,
+            8
+          ],
+          "index_zyx": [
+            7,
+            4,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

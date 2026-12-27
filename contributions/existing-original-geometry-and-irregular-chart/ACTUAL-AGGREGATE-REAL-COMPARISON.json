@@ -1,0 +1,95 @@
+{
+  "geometry_real_actual_summary": {
+    "utc": "2026-12-26T02:31:26.804901+00:00",
+    "predata_sha": "857a605b8e7998b413444cb3ec5469cc432b8bee591c00ba68bcec9baa239b72",
+    "implementation_sha": "91c42ac3ad4e5e1b1ec8fc6d8e1a2d4457a7bc03cbc87e8313903da604ccd1ee",
+    "actual_opaque_body_receipts_rehashed": 93,
+    "actual_unique_covered_stored_plane_addresses": 7795,
+    "actual_addressed_knots_bitwise_equal": 2647,
+    "actual_source_regular_cells": 1873,
+    "actual_component_mask_bitwise_equal": 799,
+    "actual_components": 39,
+    "actual_component_area_mm2": 30.842940193940773,
+    "actual_fragment_witness_count": 375,
+    "actual_fragment_witness_not_crop": {
+      "witness_only_transposed": false,
+      "witness_YXHW": [
+        5,
+        109,
+        19,
+        13
+      ],
+      "true_min_chords_mm": [
+        2.683384240337211,
+        2.8505211856260666
+      ],
+      "cell_area": 247
+    },
+    "dense_camera_and_UV_bitwise_equal": true,
+    "actual_dense_sites": 19975,
+    "actual_whole25_address_mask_bitwise_equal": true,
+    "actual_addressed_samples": 499366,
+    "actual_unknown_samples": 9,
+    "actual_all25_complete_rays": 19970,
+    "old_previous_planned_all_eight_donor_overlap_exact_reproduced": {
+      "old_union_count": 972753,
+      "new_union_count": 597174,
+      "shared_union_count": 141756,
+      "shared_new_fraction": 0.23737805061841272
+    },
+    "actual_known_only_eight_donor_overlap_new_scope": {
+      "old_union_count": 972753,
+      "new_union_count": 597153,
+      "shared_union_count": 141756,
+      "shared_new_fraction": 0.237386398460696
+    },
+    "no_CT_values_or_new_network_or_scores_or_labels_or_model": true,
+    "existing_prior_F58104_science_ABSTAIN_not_new_result": true,
+    "no_source_role_or_writing_face_or_ink_claim": true
+  },
+  "irregular_chart_real_actual_summary": {
+    "utc": "2026-12-26T02:32:06.436298+00:00",
+    "predata_sha": "a87ee800a9e080d9d0e2e01351d32f35a0d0668e7f356b8c7f7c226421b0887f",
+    "adapter_sha": "bc2db49fde1fb5013b3d155837d3d0964cf9967ee290e5078ddb77a0345a5a63",
+    "core_sha": "f23dc13f4c15b869e06b396e8e0326f0a73df1822dbe78bba383702c1e7e655f",
+    "raw_terminal_sha": "097e36cdbeb1da325b786b16bb69c2421372088c83c9d5846350c2b8ade036e2",
+    "source_geometry_sha": "4bd497947e0b132964e2d2690001fa07414ea4108a8c28a1f7fbbffbd15eca6a",
+    "source_plan_sha": "1c17a33e40a4e76a63b5911888826d32549e3ac108acfd17390e571ccc35d68b",
+    "actual_prior_output_npz_sha": "38898f78d8c720cac5a427ba0ae9086e99e7acc032b57cc40954beef11533531",
+    "actual_six_receipts_and_body_shas_verified": true,
+    "whole_fixed_sites": 19975,
+    "depths": 25,
+    "known": 499366,
+    "unknown": 9,
+    "known_mask_bitwise_equal": true,
+    "actual_known_values_bitwise_equal": true,
+    "known_mismatch_count": 0,
+    "max_actual_absolute_difference_DN": 0.0,
+    "unknown_explicit_nan_and_false": true,
+    "no_new_source_model_or_letters": true
+  },
+  "measured_zero_real_actual_summary": {
+    "utc": "2026-12-26T02:32:06.545500+00:00",
+    "predata_sha": "6112eb93b02feb6922e4672b1e1ed509d4f07f0d5aecba5171937c6e577832f8",
+    "actual_previous_original_body_sha": "e53d6634a438cc012a0d514a7f6b7c65e7eb897c23eb3e6d666dc01dc8a458a5",
+    "actual_original_receipt_sha": "82ac2e785741fd83d4f5be8c53fbb16f5194a1bcac99a4790e04f585e58db68d",
+    "actual_descriptor_sha": "81219d0ce4315e94f6b3876a19ee253fda5b6ea59a04bdcf9b794e90717e5d0a",
+    "source_key": [
+      33,
+      9,
+      2
+    ],
+    "known": 343,
+    "actual_measured_zero": 343,
+    "known_zero_remains_known_positive_false": true,
+    "deliberate_locally_unprovided": 3,
+    "unprovided_all_nan_false": true,
+    "known_bitwise_parity": true,
+    "strict_complete_sampler_rejects_missing": true,
+    "no_wire_model_or_ink_claim": true
+  },
+  "geometry_software_rejections": 68,
+  "adapter_software_rejections": 27,
+  "no_new_letters_or_publication": true,
+  "raw_or_private_driver_included": false
+}

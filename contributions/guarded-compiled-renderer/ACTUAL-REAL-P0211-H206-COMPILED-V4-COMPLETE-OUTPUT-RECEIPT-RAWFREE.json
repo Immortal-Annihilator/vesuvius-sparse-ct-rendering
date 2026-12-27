@@ -1,0 +1,28 @@
+{
+  "samples": 114688,
+  "batches": [
+    {
+      "flat_start": 0,
+      "flat_stop": 114688,
+      "stored_coordinate_shape": [
+        28,
+        64,
+        64,
+        3
+      ],
+      "raw_shape": [
+        28,
+        64,
+        64
+      ],
+      "coordinate_f64_sha256": "ba754dd4b3069e266fc223945ac0812d20158a4969217fb6ab8a6cd88d69f29a"
+    }
+  ],
+  "raw_f32_sha256": "8057d4d3cc5a76036f0d7da6e560b27d14c4caf33c5e0bae81ad17fe17688cf8",
+  "all8_positive_bool_sha256": "1e743e21bd2d13ee6285d1f56a039de15dc6753c54712fd31741f0e74471a885",
+  "raw_npy_sha256": "3b9d7399d9c0aee7e11d8bc6566ee68c2581b2aecfe97bf03838bd0269ba2e1c",
+  "mask_npy_sha256": "e97a332fe4e991418119eb3bc7edc5bab89c74630496ff5b376352d1d2a91d3e",
+  "all8_exact_plane_union_and_batch_hashes_verified": true,
+  "output_is_fixed_coordinates_only": true,
+  "upstream_float64_then_float32": true
+}

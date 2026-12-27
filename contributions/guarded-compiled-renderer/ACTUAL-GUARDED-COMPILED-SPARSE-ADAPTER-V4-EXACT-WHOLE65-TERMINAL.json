@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-26T00:10:59.929348+00:00",
+  "exact_source_terminal_sha": "c95aa0cfef9b04924abefba67be3c503058592b67cf61824d702d7f5eea78674",
+  "descriptor_sha": "5f445799c25b369ed0d7bbd5e8b7342e888a8d9e7c748973e92714b3032e3a44",
+  "guarded_adapter_sha": "d440f0968f0928882594c19971ccc00a4816c484a25aa3afddada903b447151e",
+  "actual_result": {
+    "samples": 2827825,
+    "actual_positive_count": 2827825,
+    "raw_f32_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+    "all8_positive_bool_sha256": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+    "actual_payload_bytes_written": 11583488,
+    "temporary_sparse_logical_full_shape_bytes_NOT_ACTUAL_ORIGINAL": 20971520,
+    "temporary_sparse_allocated_bytes": 11583488,
+    "temporary_setup_seconds": 0.058667971003160346,
+    "native_complete_fixed_sampling_and_actual_mask_seconds": 1.464228319004178,
+    "all8_exact_plane_union_and_batch_hashes_verified": true,
+    "temporary_nonaddressed_holes_not_genuine_source": true,
+    "temporary_store_removed": true,
+    "upstream_float64_then_float32": true
+  },
+  "actual_input_locally_derived_from_exact_complete_originals_NOT_FRESH_HTTP": true,
+  "no_new_science_or_ink_claim": true
+}

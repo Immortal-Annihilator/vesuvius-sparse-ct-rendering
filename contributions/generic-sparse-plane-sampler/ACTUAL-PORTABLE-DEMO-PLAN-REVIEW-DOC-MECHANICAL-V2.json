@@ -1,0 +1,7 @@
+{
+  "actual_plan_ranges_and_all65_batch_hashes_equal_previous": true,
+  "exact_plan_SHA": "b8c93571e56152b2860ee7148181aaefa4cf78bc6a8d804d7d8d03c76b8a5f7c",
+  "demo_code_SHA": "14a3ecf1d4074df6fbc47e4207f5cec4308e7c638d9126163e222db13f4edde0",
+  "prior_real_full_cache_output_unchanged_no_new_render_or_wire": true,
+  "actual_earlier_output_raw_SHA": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032"
+}

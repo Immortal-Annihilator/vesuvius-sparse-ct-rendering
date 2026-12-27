@@ -1,0 +1,34 @@
+{
+  "utc": "2026-12-26T04:26:41.839545+00:00",
+  "exact_V3_executor_sha256": "8bf27b2771728c49dd5044e8d06eb88ebe1eb7c948aa11b61ab6f0c2528d27df",
+  "exact_readme_sha256": "02d44b8311eb3dcdbbf1abfa09a26986c06de3c63d8e4e4beffa492a0340a256",
+  "exact_external_fixture_identity_sha256": "6f927ef213aba9cf61c09e8009fe6aab5bf47f893de02070c55d60c840b2c1c9",
+  "all_original_actual_retained_receipt_sha_pins_match_prior_actual_inventory": true,
+  "exact_actual_prior_P0191_inventory_sha256": "4df3e21254447b0f7fd8bf3534bde3f501959a2354e76e072ddcda7a169e0255",
+  "exact_prior_P0211_inventory_sha256": "54b288072e3d293a2cf0d43b790240758d20e46b4764810c0041653b458f86c6",
+  "external_fixture_identity_contains_no_local_private_path_or_library_id": true,
+  "actual_output_completion_metadata_rehash_only": {
+    "p0191": {
+      "terminal_sha256": "2fca0181500c236d2b0b5260e68f9006969371d0dd3300aa45cd134092414b70",
+      "actual_samples_per_engine": 2827825,
+      "actual_input_carrier_bytes": 20971520,
+      "logical_plan_bytes": 11583488,
+      "logical_same_key_full_bytes": 20971520,
+      "logical_interval_reduction_percent": 44.765625,
+      "all_current_child_completion_receipts_match": true
+    },
+    "p0211": {
+      "terminal_sha256": "7a7e4bf8be51d8aad9d9ee82b3d0f827b88410c13da3fb4f7509455618d21134",
+      "actual_samples_per_engine": 114688,
+      "actual_input_carrier_bytes": 1179648,
+      "logical_plan_bytes": 1179648,
+      "logical_same_key_full_bytes": 2097152,
+      "logical_interval_reduction_percent": 43.75,
+      "all_current_child_completion_receipts_match": true
+    }
+  },
+  "missing_source_actual_exit2_observed": true,
+  "independent_STATIC_claims_PASS": true,
+  "caveats": "Trusted local dependency/runtime/filesystem explicit; no proof external network authenticity or clean second installation, no measured network speed or actual new reading. Source carrier identities fixed historical bytes and receipts, not source acquisition permission. Offline no render repeated or raw bodies opened by this review.",
+  "no_source_pixels_or_execution": true
+}

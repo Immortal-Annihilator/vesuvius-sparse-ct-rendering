@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-26T21:40:13.930794+00:00",
+  "known_control": "PHerc0191 fixed prior whole65 camera; raw engineering only, prior physical/reading abstention unchanged",
+  "samples": 2827825,
+  "all_float32_bitwise_equal": true,
+  "all_actual_all8_masks_exact_equal": true,
+  "actual_positive_count": 2827825,
+  "prior_exact_raw_payload_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+  "exact_all8_mask_sha256": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+  "exact_original_full_bytes_read_verified_either_path": 20971520,
+  "exact_sparse_selected_local_planes_payload_bytes": 11583488,
+  "exact_logical_partial_fraction_of_full": 0.55234375,
+  "exact_planned_local_partial_reduction_percent": 44.765625,
+  "full_optimized_cache_hardlink_extra_body_payload_write_bytes": 0,
+  "generic_cli_actual_whole_local_render_wall_s": 5.330920492000132,
+  "optimized_stock_full_cache_actual_whole_local_render_wall_s": 4.048460857000009,
+  "generic_child_maxrss_kib": 112676,
+  "stock_child_maxrss_kib": 105104,
+  "stock_detailed_actual_timings_s": {
+    "plan_and_geometry": 0.9854863550001483,
+    "source_verification": 0.08878827800003819,
+    "full_local_link_stage": 0.05653863399993497,
+    "native_mask_and_sample_compute": 0.8441839729998719,
+    "per_batch_output_copy": 0.017075024001087513,
+    "all_batch_workload_wall": 1.8200487300000532,
+    "output_flush_and_final_verification": 0.9105335779997858,
+    "whole_wall_to_verified_output": 3.8613955749999604,
+    "whole_wall_after_link_cleanup_and_full_readback": 3.908032910999964
+  },
+  "one_order_generic_then_stock_warm_cache_possible": true,
+  "stock_baseline_and_generic_receipts_SHA256": [
+    "15ef8c6be528ee50d68b6b13a70c5efe01afd4e946eb6d8b5f702e240ca7ebdf",
+    "24dc2722f991d03e5adc35f22a80b3c79a14fa79b6ab8da41aa970a195c62480"
+  ],
+  "fresh_local_verified_body_receipt_SHA256": "4e204316e0a3cd7ddeb0cc7182770e71644ef780c0baebcd112816acd156cc56",
+  "actual_source_transport_unchanged_from_old_archive": true,
+  "no_new_HTTP_or_remote_speed_measurement_or_ink_or_geometry": true
+}

@@ -1,0 +1,31 @@
+{
+  "added_exact_upstream_notice_and_provenance": [
+    "contributions/guarded-compiled-renderer/UPSTREAM-VILLA-MIT-NOTICE.txt",
+    "contributions/guarded-compiled-renderer/UPSTREAM-VILLA-PROVENANCE.md"
+  ],
+  "all_contribution_code_unchanged": true,
+  "changed_documentation_only": [
+    "SOURCE-READER-PROGRESS-CANDIDATE-PRIVATE-README.md",
+    "contributions/guarded-compiled-renderer/README.md"
+  ],
+  "not_exhaustive_privacy_check": true,
+  "omitted_private_only_members": [
+    "contributions/guarded-compiled-renderer/ACTUAL-INDEPENDENT-COMPILED-COMBINED-PRIVATE-CUSTODY.json",
+    "contributions/guarded-compiled-renderer/ACTUAL-ORDERED-TIFF-PRIVATE-PINNED-READBACK.json",
+    "contributions/guarded-compiled-renderer/ACTUAL-V4-PRIVATE-PINNED-READBACK.json",
+    "contributions/guarded-compiled-renderer/local-reproduction-runner-P0191-prior-workspace.py.txt"
+  ],
+  "owner_release_approval_and_original_license_unresolved": true,
+  "pattern_scan_hits": {
+    "absolute_local": [],
+    "internal_account": [],
+    "personal_email": [],
+    "private_agent_path": [],
+    "private_library_ids": []
+  },
+  "private_preparation_only_no_release": true,
+  "unchanged_members_count": 73,
+  "utc": "2026-12-26T06:43:49.194109+00:00",
+  "v12_all_CRC_member_SHA_verified": true,
+  "v12_original_archive_sha": "98c8179e1f3d6e819da516ead56e6b3361b2aad6b0cc2baac84ef2083a7ff588"
+}

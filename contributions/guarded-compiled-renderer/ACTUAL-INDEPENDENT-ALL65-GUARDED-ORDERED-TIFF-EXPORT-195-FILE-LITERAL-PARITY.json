@@ -1,0 +1,12 @@
+{
+  "UTC": "2026-12-26T00:15:59.612099+00:00",
+  "root_actual_ordered_TIFF_complete_sha256": "08f8c322c39beaa990f1d4fae5aa52c9c896f097253154fed5025a477f72ce23",
+  "root_guarded_origin_sha256": "62479e20f2f160fd2d4520c2e4d4a3184e6ba31d1280e307b26db35f41b2341e",
+  "all_actual_195_tiff_blocks_SHA_verified": true,
+  "actual_depth_count": 65,
+  "actual_values": 2827825,
+  "all_raw_float32_payload_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+  "all8_positive_bool_payload_sha": "32a3ce9b80a4e502cca3514ea9d21f2b00e05806493deb10e117a791f64dc485",
+  "all_actual_explicit_uint8_tiff_truncation_equals_float32_rule": true,
+  "no_new_source_or_reading_or_geometry_claim": true
+}

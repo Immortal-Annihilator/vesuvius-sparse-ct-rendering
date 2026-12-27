@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-26T00:29:40.517072+00:00",
+  "private_v9_archive_sha256": "010738f9b5c38475fc603ec801eb1fa403baddc24d21c80b381cce7006373de8",
+  "reviewer": "existing independent Astra 6.3 Max cloud text-validation researcher",
+  "exact_strict_compiled_wrapper_sha256": "4f9d45aa07a1c53af15c365d0001a1eb0384fe25f36ef4d4f410bab402e16ecd",
+  "review_result": "No material flaw for documented trusted caller. Exact canonical plan/all8 and strict inventory identity/receipt/range checks before sampling, local derived slices explicitly not H206, disk reserve covers sparse partial/derived/output on supported filesystem, final source and every receipt/body rechecked before rename. Actual P0191 full cache 20,971,520 B, derived 11,583,488 B, exact raw/mask. Use matching authenticated PYTHONPATH modules; outer verified core_path alone cannot authenticate a different imported module. Cap is partial-plane payload and full cache carriers additionally global MAX_SOURCE, not per-request new transport cap; sparse disk estimate presumes sparse/supported filesystem. No rerun required.",
+  "actual_independent_true_H206_and_compressed_fractional_controls_previously_backed": true,
+  "no_new_ink_or_geometry_claim": true,
+  "no_release_or_entry_authorized": true
+}

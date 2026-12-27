@@ -1,0 +1,1 @@
+Exact upstream MIT notice from https://github.com/ScrollPrize/villa/blob/78180bea4f664f1013445639daded9939ec523f7/LICENSE. The native extension is an external dependency, not bundled. This notice does not grant or select a license for our original contributions; owner approval and attribution still required.

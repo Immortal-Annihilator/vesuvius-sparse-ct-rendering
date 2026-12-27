@@ -1,0 +1,11 @@
+{
+  "all_shared_non_readme_manifest_files_equal": true,
+  "combined_independent_final_review_pending": true,
+  "exact_contribution_code_and_evidence_unchanged": true,
+  "member_count_without_manifest": 68,
+  "no_new_science_or_ink_or_publication": true,
+  "old_independent_component_review_preserved": true,
+  "source_guarded_v9_sha256": "010738f9b5c38475fc603ec801eb1fa403baddc24d21c80b381cce7006373de8",
+  "source_irregular_v9_sha256": "25c86c5bc8bfa87b681aada128801ce4c9c83a68cd46d5af9216c36e40bf9b8c",
+  "utc": "2026-12-26T03:54:20.404377+00:00"
+}

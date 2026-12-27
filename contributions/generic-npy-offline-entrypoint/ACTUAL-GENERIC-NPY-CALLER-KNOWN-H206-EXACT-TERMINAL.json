@@ -1,0 +1,63 @@
+{
+  "utc": "2026-12-26T04:39:45.354312+00:00",
+  "status": "actual_known_prior_control_exact_generic_NPY_caller",
+  "code_sha256": "9d07549073696862c3f1379b8fb90131c542cd2282af19e75377e2130fffc1a5",
+  "doc_sha256": "27c266eedd0c25f891be05e87adaa71a73f740bd6f373809d71a4decbbbf68f9",
+  "source_archive_sha256": "039f302937c02dad30a583e28e23fbc0bb9a992ff3053f8b6e58ad960a6c0b3e",
+  "actual_coordinate_array_file_sha256": "83f5b5f964930cab246e7fc10aa8b05fbf3e8b223081d81b1c269508c2acb357",
+  "plan_sha256": "80f4d93ee5b99be1d69155fbe8bcc49395bdd4f30791309af0dfea2d142e01bd",
+  "numpy_result_sha256": "58039817caf1578ae015b2ac3df5d33cb6540bdc98c158fd0548f311374a9d24",
+  "compiled_result_sha256": "fea1203d1adcfdf469a86ceb3f724e682c0e85409dc54bc5391c2b06a7bcbd20",
+  "actual_samples": 114688,
+  "actual_prior_source_rows": [
+    {
+      "key": [
+        65,
+        31,
+        24
+      ],
+      "range_inclusive": [
+        688128,
+        1867775
+      ],
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0211/volumes/20250821151803-9.362um-1.2m-113keV-masked.zarr/0/65/31/24",
+      "etag": "\"ff83dd904bbcfe362b5a545c307d03e0\"",
+      "http": 206,
+      "actual_body_bytes": 1179648,
+      "actual_body_sha256": "ed4a1af8dd5379ff19c4e3d9339fb87ee52a8a841af0d292efeb2861e11b3d83",
+      "actual_receipt_sha256": "fa13c3d5a949cc9ab2c91cbbdf6e06d06e107eaeb3dfc0612860b96fc6a28799",
+      "ordinal": 0
+    }
+  ],
+  "raw_float32_sha256": "8057d4d3cc5a76036f0d7da6e560b27d14c4caf33c5e0bae81ad17fe17688cf8",
+  "positive_bool_sha256": "1e743e21bd2d13ee6285d1f56a039de15dc6753c54712fd31741f0e74471a885",
+  "compiled_schema": "strict-guarded-compiled-plane-complete-v1",
+  "equal_all_float32_and_bool_arrays": true,
+  "wrong_manifest_negative_exit_two_and_no_output": true,
+  "wrong_manifest_stderr": "FAILED: coordinate NPY SHA mismatch",
+  "no_new_network_no_ink_no_reading": true,
+  "external_clean_install_adoption_not_established": true,
+  "independent_review_pending": true,
+  "actual_manifest_sha256": "ecfbdbeec122640e64d7e659b26e8af69d19b00744b862f73a21d9d54f5fb84e",
+  "actual_numpy_cli_sidecar_sha256": "c8f8dfc490d08b821a90a2091a75417c27df54f571b991aaea74548ee8fed4e9",
+  "actual_compiled_cli_sidecar_sha256": "dddd332c08dd4ec9a616e79bf3ae9c1984d65b2fdefea349461c03997baaeabe",
+  "compiled_runtime_identity": {
+    "batch_manifest_sha256": "ecfbdbeec122640e64d7e659b26e8af69d19b00744b862f73a21d9d54f5fb84e",
+    "ordered_npy_sha256": [
+      "83f5b5f964930cab246e7fc10aa8b05fbf3e8b223081d81b1c269508c2acb357"
+    ],
+    "checked_component_sha256": {
+      "generic-sparse-plane-sampler/sparse_plane_sampler.py": "f23dc13f4c15b869e06b396e8e0326f0a73df1822dbe78bba383702c1e7e655f",
+      "generic-sparse-plane-sampler/strict_generic_plane.py": "ebecd64e04d3a03a461da4d0c2d8a7313b111fe21380f236ba038549a914d76f",
+      "guarded-compiled-renderer/guarded_compiled_adapter.py": "d440f0968f0928882594c19971ccc00a4816c484a25aa3afddada903b447151e",
+      "guarded-compiled-renderer/strict_guarded_compiled_plane.py": "4f9d45aa07a1c53af15c365d0001a1eb0384fe25f36ef4d4f410bab402e16ecd"
+    },
+    "no_external_transport_or_authority_claim": true,
+    "native_extension_sha256": "3f57f0e91a8ce250f379f8538f47510ec0b26032350a183d44f604bb7571f5b6",
+    "native_binding_sha256": "da31f4736501254502e1130b2515dc9857bf73867f08f5cf91dd976d817be993",
+    "native_version": "0.1.0",
+    "engine": "compiled"
+  },
+  "independent_review_correction_exact_execution_bytes_no_shadowing": true,
+  "independent_final_review_pending": true
+}

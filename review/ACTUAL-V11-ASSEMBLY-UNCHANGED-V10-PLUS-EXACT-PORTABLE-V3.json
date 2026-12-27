@@ -1,0 +1,16 @@
+{
+  "actual_prior_component_independent_review_preserved": true,
+  "all_old_non_readme_contribution_bytes_unchanged": true,
+  "full_combined_independent_review_pending": true,
+  "no_publication_or_submission": true,
+  "portable_v3_component_member_sha256": {
+    "ACTUAL-INDEPENDENT-PIPELINE-V3-STATIC-CLAIMS-EXACT-RECEIPTS-AND-TERMINALS-REVIEW-NO_RAW_NO_RUN.json": "964781c2d52c8e74ed1cb3d9181171abb4df4f35263a97bd2664ca1729e7af57",
+    "ACTUAL-PORTABLE-TWO-CASE-REPRODUCTION-TERMINAL.json": "0604a77f21dd761cb00910829a219bb9982cf6919b18e811c68787afd46aca2d",
+    "EXTERNAL-FIXTURE-IDENTITIES.json": "6f927ef213aba9cf61c09e8009fe6aab5bf47f893de02070c55d60c840b2c1c9",
+    "README-PORTABLE-OFFLINE-REPRODUCTION.md": "02d44b8311eb3dcdbbf1abfa09a26986c06de3c63d8e4e4beffa492a0340a256",
+    "reproduce_source_reader_offline.py": "8bf27b2771728c49dd5044e8d06eb88ebe1eb7c948aa11b61ab6f0c2528d27df"
+  },
+  "portable_v3_independent_static_claims_review_included": true,
+  "utc": "2026-12-26T04:28:42.239542+00:00",
+  "v10_exact_sha256": "bd889def2a6abc7b25f8d8091190da0e4ccc555fece38eb4a0d76ff56099b477"
+}

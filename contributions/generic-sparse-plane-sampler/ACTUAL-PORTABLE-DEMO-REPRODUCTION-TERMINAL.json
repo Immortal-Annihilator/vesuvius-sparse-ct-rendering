@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-25T22:55:44.626492+00:00",
+  "portable_demo_code_sha": "f9751beec0cdd919dea52d88db4f8ed7303dd98f7197fae899d3d530a3245990",
+  "generic_core_sha": "f23dc13f4c15b869e06b396e8e0326f0a73df1822dbe78bba383702c1e7e655f",
+  "strict_wrapper_sha": "ebecd64e04d3a03a461da4d0c2d8a7313b111fe21380f236ba038549a914d76f",
+  "actual_portable_plan_sha": "b8c93571e56152b2860ee7148181aaefa4cf78bc6a8d804d7d8d03c76b8a5f7c",
+  "actual_portable_complete_receipt_sha": "1d594e2384f8555ed88cc360184c8bc483ba0732adf79a7a5d1818cab9748000",
+  "actual_expected_plan_samples": 2827825,
+  "exact_plane_payload": 11583488,
+  "full_same_key_payload": 20971520,
+  "actual_output_raw_sha": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032",
+  "bit_equal_to_prior_actual_native_full_vs_local_sparse": true,
+  "no_new_wire": true,
+  "source_role_previous_negative_unchanged": true
+}

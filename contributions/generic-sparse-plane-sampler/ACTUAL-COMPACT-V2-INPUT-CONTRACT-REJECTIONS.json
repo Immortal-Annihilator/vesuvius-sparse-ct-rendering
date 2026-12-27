@@ -1,0 +1,16 @@
+{
+  "actual_original_sha": "41e06a0f4ed9ed31cc9b2bd343c2886dc24471ac906995121496975c94d03794",
+  "actual_plane_sha": "77e771019d16943d2ec32f8e40d3a741f0abea27cdbd6485c0164b034b467a32",
+  "literal_value_equal": true,
+  "actual_zero_found_in_selected_plane": false,
+  "exact_value": 92,
+  "explicit_rejections": [
+    "fractional donor",
+    "missing adjacent plane",
+    "negative raw budget",
+    "nan raw budget",
+    "bool raw budget",
+    "one-byte-short budget"
+  ],
+  "implementation_sha": "a29f645ae260a4d2b6e80fe337eb0523350883f6551bb156c393a7d88262148e"
+}

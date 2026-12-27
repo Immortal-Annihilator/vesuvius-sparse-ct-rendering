@@ -1,0 +1,87 @@
+{
+  "utc": "2026-12-26T00:04:14.904325+00:00",
+  "source_terminal_sha": "c95aa0cfef9b04924abefba67be3c503058592b67cf61824d702d7f5eea78674",
+  "descriptor_sha": "5f445799c25b369ed0d7bbd5e8b7342e888a8d9e7c748973e92714b3032e3a44",
+  "native_api": "vc_reader.reader.open_zarr / ZarrReader.sample; retained compiled distribution, threads=1; local file path with only exact10 independently SHA-verified complete originals",
+  "no_network_no_missing_source_fallback_claim": true,
+  "actual_all_donor_chunk_coverage_verified": true,
+  "actual_results": [
+    {
+      "repeat": 0,
+      "mode": "float32",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.0021412919959402643,
+      "complete65_sample_and_compare_seconds": 0.11930458599817939,
+      "float32_cast_exact_count_against_generic": 210852,
+      "max_abs_DN_against_generic": 0.002044677734375,
+      "RMSE_DN_against_generic": 0.00011788925737156901,
+      "cast_f32_raw_sha256": "0bff2225282f2b5b3bcbfed9a32e0475934a98f02fbdec6e483168e49b8363eb"
+    },
+    {
+      "repeat": 0,
+      "mode": "float64",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.0012672969969571568,
+      "complete65_sample_and_compare_seconds": 0.12880419799330411,
+      "float32_cast_exact_count_against_generic": 2827825,
+      "max_abs_DN_against_generic": 0.0,
+      "RMSE_DN_against_generic": 0.0,
+      "cast_f32_raw_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032"
+    },
+    {
+      "repeat": 1,
+      "mode": "float64",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.0009503389956080355,
+      "complete65_sample_and_compare_seconds": 0.10860758800117765,
+      "float32_cast_exact_count_against_generic": 2827825,
+      "max_abs_DN_against_generic": 0.0,
+      "RMSE_DN_against_generic": 0.0,
+      "cast_f32_raw_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032"
+    },
+    {
+      "repeat": 1,
+      "mode": "float32",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.0010571300008450635,
+      "complete65_sample_and_compare_seconds": 0.14740655000059633,
+      "float32_cast_exact_count_against_generic": 210852,
+      "max_abs_DN_against_generic": 0.002044677734375,
+      "RMSE_DN_against_generic": 0.00011788925737156901,
+      "cast_f32_raw_sha256": "0bff2225282f2b5b3bcbfed9a32e0475934a98f02fbdec6e483168e49b8363eb"
+    },
+    {
+      "repeat": 2,
+      "mode": "float32",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.001056469998729881,
+      "complete65_sample_and_compare_seconds": 0.13739879299828317,
+      "float32_cast_exact_count_against_generic": 210852,
+      "max_abs_DN_against_generic": 0.002044677734375,
+      "RMSE_DN_against_generic": 0.00011788925737156901,
+      "cast_f32_raw_sha256": "0bff2225282f2b5b3bcbfed9a32e0475934a98f02fbdec6e483168e49b8363eb"
+    },
+    {
+      "repeat": 2,
+      "mode": "float64",
+      "threads": 1,
+      "n": 2827825,
+      "local_open_seconds": 0.0009585320003679954,
+      "complete65_sample_and_compare_seconds": 0.10931910999352112,
+      "float32_cast_exact_count_against_generic": 2827825,
+      "max_abs_DN_against_generic": 0.0,
+      "RMSE_DN_against_generic": 0.0,
+      "cast_f32_raw_sha256": "6adae4e2e43af7103e384cd8002dd2508f71cbc151c551cbf302c40dcbb87032"
+    }
+  ],
+  "median_sample_and_compare_seconds": {
+    "float32": 0.13739879299828317,
+    "float64": 0.10931910999352112
+  },
+  "note": "Real local complete full source comparison. Native timing includes coordinate construction, actual sample and error comparison; previous generic timed sample/coordinate/hash only, not identical timing overhead or source transport. F32 native uses relative f32 and accumulation; f64 path tested casting final output to f32. No claim of same output if actual numbers differ."
+}

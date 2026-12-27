@@ -1,0 +1,367 @@
+{
+  "actual_total_points": 2827825,
+  "actual_scalar_coordinate_changed_count_ZYX": [
+    0,
+    2827825,
+    2827825
+  ],
+  "actual_floor_changed_coordinate_count_ZYX": [
+    0,
+    7,
+    28
+  ],
+  "actual_points_any_floor_changed": 35,
+  "actual_max_abs_delta_stored_voxel_ZYX": [
+    0.0,
+    7.629331548741902e-06,
+    1.5258691519193235e-05
+  ],
+  "actual_max_abs_delta_um_ZYX": [
+    0.0,
+    0.00028570320783728677,
+    0.0005714074800107483
+  ],
+  "actual_prior_full_all8_source_planes": 707,
+  "actual_documented_effective_full_all8_source_planes": 707,
+  "actual_plane_additions": [],
+  "actual_plane_drops": [],
+  "actual_exact_plane_and_range_plan_equal": true,
+  "actual_original_ranges": [
+    {
+      "key": [
+        19,
+        3,
+        6
+      ],
+      "local_Z_inclusive": [
+        7,
+        19
+      ],
+      "range_inclusive": [
+        114688,
+        327679
+      ]
+    },
+    {
+      "key": [
+        19,
+        3,
+        7
+      ],
+      "local_Z_inclusive": [
+        7,
+        19
+      ],
+      "range_inclusive": [
+        114688,
+        327679
+      ]
+    },
+    {
+      "key": [
+        19,
+        3,
+        8
+      ],
+      "local_Z_inclusive": [
+        7,
+        11
+      ],
+      "range_inclusive": [
+        114688,
+        196607
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        6
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        7
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        8
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        9
+      ],
+      "local_Z_inclusive": [
+        7,
+        28
+      ],
+      "range_inclusive": [
+        114688,
+        475135
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        9
+      ],
+      "local_Z_inclusive": [
+        95,
+        120
+      ],
+      "range_inclusive": [
+        1556480,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        7
+      ],
+      "local_Z_inclusive": [
+        28,
+        100
+      ],
+      "range_inclusive": [
+        458752,
+        1654783
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        8
+      ],
+      "local_Z_inclusive": [
+        10,
+        120
+      ],
+      "range_inclusive": [
+        163840,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        9
+      ],
+      "local_Z_inclusive": [
+        19,
+        120
+      ],
+      "range_inclusive": [
+        311296,
+        1982463
+      ]
+    }
+  ],
+  "actual_effective_ranges": [
+    {
+      "key": [
+        19,
+        3,
+        6
+      ],
+      "local_Z_inclusive": [
+        7,
+        19
+      ],
+      "range_inclusive": [
+        114688,
+        327679
+      ]
+    },
+    {
+      "key": [
+        19,
+        3,
+        7
+      ],
+      "local_Z_inclusive": [
+        7,
+        19
+      ],
+      "range_inclusive": [
+        114688,
+        327679
+      ]
+    },
+    {
+      "key": [
+        19,
+        3,
+        8
+      ],
+      "local_Z_inclusive": [
+        7,
+        11
+      ],
+      "range_inclusive": [
+        114688,
+        196607
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        6
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        7
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        8
+      ],
+      "local_Z_inclusive": [
+        7,
+        120
+      ],
+      "range_inclusive": [
+        114688,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        9
+      ],
+      "local_Z_inclusive": [
+        7,
+        28
+      ],
+      "range_inclusive": [
+        114688,
+        475135
+      ]
+    },
+    {
+      "key": [
+        19,
+        4,
+        9
+      ],
+      "local_Z_inclusive": [
+        95,
+        120
+      ],
+      "range_inclusive": [
+        1556480,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        7
+      ],
+      "local_Z_inclusive": [
+        28,
+        100
+      ],
+      "range_inclusive": [
+        458752,
+        1654783
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        8
+      ],
+      "local_Z_inclusive": [
+        10,
+        120
+      ],
+      "range_inclusive": [
+        163840,
+        1982463
+      ]
+    },
+    {
+      "key": [
+        19,
+        5,
+        9
+      ],
+      "local_Z_inclusive": [
+        19,
+        120
+      ],
+      "range_inclusive": [
+        311296,
+        1982463
+      ]
+    }
+  ],
+  "actual_original_payload_bytes": 11583488,
+  "actual_effective_payload_bytes": 11583488,
+  "no_upstream_native_execution_or_raw_intensity_or_source": true,
+  "interpretation": "Actual documented point packing source-plan footprint from existing numerical geometry; generic f64 arithmetic with f32 output does not guarantee vc_reader u8 local-f32 weight/accumulation parity. Strict all8 no unknown fill versus upstream boundary/zero-weight semantics. Use effective q as separate coordinate contract for future upstream integration, no historical ABI change, no reading or model claim."
+}

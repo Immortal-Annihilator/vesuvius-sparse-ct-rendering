@@ -1,0 +1,8 @@
+{
+  "utc": "2026-12-26T04:41:12.674734+00:00",
+  "final_code_sha256": "9d07549073696862c3f1379b8fb90131c542cd2282af19e75377e2130fffc1a5",
+  "actual_terminal_sha256": "a326cbbe8bd6f43d896ecaa87d13e2140ca9eb7fae50476e19420d11f8d97bb7",
+  "independent_Text_final_static_pass": true,
+  "scope": "checked exact execution module bytes dependency order, no normal search/stale cache, preexisting names refused, component rechecked before staged final render, exact manifest/ordered NPY SHA sidecar, native ABI signatures/fingerprints. No arrays or network run by reviewer.",
+  "caveats": "trusted local filesystem and source/receipt authentication external; interrupted partial plan refused by exact recomputation; independent adoption and new reading absent."
+}
