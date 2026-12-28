@@ -6,14 +6,18 @@ from pathlib import Path
 import math, json, hashlib, struct
 from importlib.metadata import version
 import numpy as np
+if not __debug__: raise RuntimeError('Verified VCD3D index integrity requires Python assertions enabled (no -O or -OO)')
 H=lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
 SCHEMA_BYTES={'configuration':{'endian':'little'},'name':'bytes'}
 SCHEMA_INNER=[SCHEMA_BYTES,{'configuration':{'predictor':'fast','quant':1},'name':'vc-delta3d'}]
+# The inner bytes codec serializes uint8, so endian is inapplicable.
+# Keep the separate uint64 index bytes codec explicitly little-endian.
+SCHEMA_INNER_UINT8=(SCHEMA_INNER,[{'name':'bytes'},SCHEMA_INNER[1]],[{'configuration':{},'name':'bytes'},SCHEMA_INNER[1]],[{'configuration':{'endian':'big'},'name':'bytes'},SCHEMA_INNER[1]])
 MAX=(1<<64)-1
 def layout(actual_descriptor,expect_sha256):
  p=Path(actual_descriptor);assert p.is_file() and not p.is_symlink();raw=p.read_bytes();assert hashlib.sha256(raw).hexdigest()==expect_sha256
  a=json.loads(raw);assert a['zarr_format']==3 and a['node_type']=='array' and a['data_type']=='uint8' and a['fill_value']==0 and a['chunk_key_encoding']=={'name':'default','configuration':{'separator':'/'}} and a['chunk_grid']['name']=='regular' and len(a['codecs'])==1 and a['codecs'][0]['name']=='sharding_indexed'
- c=a['codecs'][0]['configuration'];assert c['chunk_shape']==[64]*3 and c['index_location']=='end' and c['index_codecs']==[SCHEMA_BYTES,{'name':'crc32c'}] and c['codecs']==SCHEMA_INNER
+ c=a['codecs'][0]['configuration'];assert c['chunk_shape']==[64]*3 and c['index_location']=='end' and c['index_codecs']==[SCHEMA_BYTES,{'name':'crc32c'}] and c['codecs'] in SCHEMA_INNER_UINT8
  sh=tuple(a['shape']);outer=tuple(a['chunk_grid']['configuration']['chunk_shape']);assert len(sh)==len(outer)==3 and all(type(n)is int and n>0 for n in sh) and all(type(n)is int and 64<=n<=1024 and n%64==0 for n in outer)
  g=tuple(n//64 for n in outer)
  return {'exact_descriptor_sha256':expect_sha256,'array_shape':sh,'outer_grid_shape':outer,'inner_cube_shape':(64,)*3,'index_grid_shape':g,'index_bytes':math.prod(g)*16+4}

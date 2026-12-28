@@ -9,7 +9,7 @@ Research software for Vesuvius Challenge source-constrained rendering: select ex
 - [Portable check / plan / reproduce](contributions/portable-offline-entrypoint/README-PORTABLE-OFFLINE-REPRODUCTION.md): known engineering examples, NumPy and guarded compiled paths, exact output and standard TIFF export.
 - [Historical TIFXYZ adapter](contributions/historical-native-donor-planner/README.md): exact historical interpolation convention and verified original sparse plane donors.
 - [VCD3D index and coordinate planner](contributions/vcd3d-coordinate-index-planner/README.md): exact selected compressed source entries, distinct from uncompressed plane workload.
-- [Full methods, prior art, real comparisons, and limitations](SOURCE-READER-PROGRESS-CANDIDATE-PRIVATE-README.md): original v13 source-reader dossier retained unchanged, with the old v13 member ledger renamed `V13-CONTENTS-SHA256.json`. This addition does not change its original methods or results. Verify the complete new package using `SHA256SUMS`.
+- [Full methods, prior art, real comparisons, and limitations](SOURCE-READER-PROGRESS-CANDIDATE-PRIVATE-README.md): original v13 source-reader dossier retained unchanged, with the old v13 member ledger renamed `V13-CONTENTS-SHA256.json`. This historical ledger records the earlier v13 snapshot, not later source corrections. Its methods and results are unchanged. Verify the current complete repository package using `SHA256SUMS`.
 
 ## Real evidence, distinguish transfer from local selection
 

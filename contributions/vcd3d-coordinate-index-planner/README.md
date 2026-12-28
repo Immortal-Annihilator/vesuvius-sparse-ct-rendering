@@ -18,7 +18,7 @@ entries, groups, crc = parse_actual_tail(actual_verified_tail, actual_shard_size
 # SparseActualVolume samples verified decoded inner64 with explicit measured validity.
 ```
 
-Supported only exact actual Zarr v3 uint8, `sharding_indexed`, 64³ inner, outer dimensions integer multiples of 64, index-end little-endian pairs + CRC32C, `vc-delta3d` official supported configuration. Authoritative Zarr shard key is `c/z/y/x`; exact OME stored/native/world transform must be validated independently. This helper assumes stored-level coordinates, not native L0 or world units. The preplanner requires a complete all-eight logical coordinate bound; local sparse sampler can report missing/unsupported samples as NaN+false, not zeros. Provider-approved actual source receipt validation and official decoder are separate. Do not mix reconstructions or infer same physical sheet from known coordinate addresses.
+Supported only exact actual Zarr v3 uint8, `sharding_indexed`, 64³ inner, outer dimensions integer multiples of 64, index-end little-endian pairs + CRC32C, `vc-delta3d` official supported configuration. The inner `bytes` codec may omit its configuration/endian for `uint8` (which is one byte), or explicitly specify little or big endian. The multi-byte shard index must still explicitly specify little endian and CRC32C. These are exact accepted descriptor forms, not normalization of the original descriptor. The verified index and receipt APIs reject optimized Python (`-O` and `-OO`) because integrity checks require assertions enabled. Authoritative Zarr shard key is `c/z/y/x`; exact OME stored/native/world transform must be validated independently. This helper assumes stored-level coordinates, not native L0 or world units. The preplanner requires a complete all-eight logical coordinate bound; local sparse sampler can report missing/unsupported samples as NaN+false, not zeros. Provider-approved actual source receipt validation and official decoder are separate. Do not mix reconstructions or infer same physical sheet from known coordinate addresses.
 
 ## Actual prior source integration, not new transport
 
@@ -35,3 +35,9 @@ python demo_fixed_P1203_vcd3d_plan.py --descriptor exact-level-zarr.json --outpu
 ```
 
 This produces exactly the old fixed 6,591 stored coordinates' 3 inner entries in 2 outer shards and matches the [actual expected plan](ACTUAL-EXPECTED-P1203-THREE-INNER-COORDINATE-PLAN.json) byte-for-byte; the exact public original partial ranges and prior hashes are documented in [actual expected receipt plan](DEMO-EXPECTED-P1203-PUBLIC-SOURCE-RECEIPT-PLAN.json). The exact descriptor SHA and canonical volume are required; no silent substitute. Existing `verified_vcd3d_resume/` helpers are separate caller-verified receipt and index adapters, not a network downloader. `strict_vcd3d_coordinate_contract.py` verifies typed coordinate/layout semantics and measured support, not all external receipt authenticity or no-extra-cube inventory on its own. The user must pin and authenticate the exact source identities, coordinate frame, official decoder and source permissions, then use an exact trusted index/receipt adapter before populating the local sampler. An independently verified exact earlier decoder implementation supplied the actual reference output; no compiled binary is distributed here.
+
+Local descriptor-schema and CRC regression (generated metadata only; no source access or CT values):
+
+```bash
+python contributions/vcd3d-coordinate-index-planner/tests/test_uint8_index_layout.py
+```
